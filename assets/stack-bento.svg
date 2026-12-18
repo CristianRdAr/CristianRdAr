@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="544" viewBox="0 0 1200 544" role="img" aria-label="Stack técnico organizado por capas: Frontend, Backend, Bases de datos y Control de versiones">
+  <title>Stack técnico por capas</title>
+
+  <!-- Fondo -->
+  <rect x="0" y="0" width="1200" height="544" rx="24" fill="#FAFAF7"/>
+  <rect x="0.5" y="0.5" width="1199" height="543" rx="23.5" fill="none" stroke="#E7E5DE" stroke-width="1"/>
+
+  <!-- Cabecera -->
+  <circle cx="44" cy="62" r="5" fill="#E8A33D"/>
+  <text x="62" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2" fill="#6B7280">STACK TÉCNICO</text>
+  <text x="40" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#17202A">Tecnologías organizadas por capas</text>
+
+  <!-- 01 · Frontend -->
+  <rect x="40" y="134" width="740" height="174" rx="20" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="64" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#0E7C66">CAPA 01</text>
+  <text x="64" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202A">Frontend</text>
+
+  <rect x="64" y="226" width="74" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="101" y="251" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">HTML</text>
+
+  <rect x="150" y="226" width="65" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="182" y="251" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">CSS</text>
+
+  <rect x="227" y="226" width="124" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="289" y="251" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">JavaScript</text>
+
+  <rect x="363" y="226" width="82" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="404" y="251" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">React</text>
+
+  <rect x="457" y="226" width="141" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="527" y="251" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">Tailwind CSS</text>
+
+  <text x="64" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#6B7280">Componentes, estilos y experiencia de usuario</text>
+
+  <!-- 02 · Backend -->
+  <rect x="800" y="134" width="360" height="174" rx="20" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="824" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#0E7C66">CAPA 02</text>
+  <text x="824" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202A">Backend</text>
+
+  <rect x="824" y="226" width="65" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="856" y="251" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">PHP</text>
+
+  <text x="824" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#6B7280">Lógica de servidor y endpoints</text>
+
+  <!-- 03 · Bases de datos -->
+  <rect x="40" y="328" width="550" height="174" rx="20" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="64" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#0E7C66">CAPA 03</text>
+  <text x="64" y="398" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202A">Bases de datos</text>
+
+  <rect x="64" y="420" width="65" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="96" y="445" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">SQL</text>
+
+  <rect x="141" y="420" width="82" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="182" y="445" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">MySQL</text>
+
+  <text x="64" y="484" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#6B7280">Modelos, consultas y datos fiables</text>
+
+  <!-- 04 · Control de versiones -->
+  <rect x="610" y="328" width="550" height="174" rx="20" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="634" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#0E7C66">CAPA 04</text>
+  <text x="634" y="398" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202A">Control de versiones</text>
+
+  <rect x="634" y="420" width="65" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="666" y="445" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">Git</text>
+
+  <rect x="711" y="420" width="90" height="38" rx="19" fill="#F1F3F5" stroke="#E3E1DA"/>
+  <text x="756" y="445" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1F2937">GitHub</text>
+
+  <text x="634" y="484" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#6B7280">Trazabilidad y trabajo en equipo</text>
+</svg>

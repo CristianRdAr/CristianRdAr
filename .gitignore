@@ -1,0 +1,64 @@
+# ============================================================
+# .gitignore — Perfil de GitHub CristianRdAr
+# Agrupado por categorías. Personaliza según los proyectos
+# que vayas a añadir a este repositorio.
+# ============================================================
+
+# ------------------------------------------------------------
+# Contexto interno de sesiones IA (NO subir a GitHub)
+# Contiene historial, estado y datos privados de las sesiones
+# con herramientas como OpenCode.
+# ------------------------------------------------------------
+.opencode/
+
+# ------------------------------------------------------------
+# Variables de entorno y secretos
+# Nunca subir archivos con claves, tokens ni credenciales.
+# Documenta las variables necesarias en .env.example
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ------------------------------------------------------------
+# Dependencias y artefactos de construcción
+# ------------------------------------------------------------
+node_modules/
+dist/
+build/
+vendor/
+
+# ------------------------------------------------------------
+# Python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ------------------------------------------------------------
+# Archivos de sistema y temporales
+# ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.log
+
+# ------------------------------------------------------------
+# Borradores y propuestas de diseño (no subir a GitHub)
+# Contiene versiones alternativas del perfil (v1-oscura, etc.)
+# ------------------------------------------------------------
+_propuestas/
+
+# ------------------------------------------------------------
+# Vista previa local del README (no subir a GitHub)
+# Renderiza README.md + assets en estética oscura de GitHub
+# ------------------------------------------------------------
+preview.html
+
+# ------------------------------------------------------------
+# Editores de código
+# ------------------------------------------------------------
+.idea/
+.vscode/
+
+preview*.html
